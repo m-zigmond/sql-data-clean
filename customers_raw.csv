@@ -1,0 +1,318 @@
+customer_id,name,email,city,state,signup_date,signup_channel,age
+C0094,Priya Ferreira,priya.ferreira94@yahoo.com,New York,NY,16-Sep-2023,PAID_ADS,19
+C0140,Grace Brown,grace.brown140@yahoo.com,  Chicago,IL,24-Mar-2024,organic ,41
+C0178,Omar Brown,omar.brown178@gmail.com,Dallas,TX,07-Sep-2022,Organic,37
+C0084,Liam Kim,liam.kim84@yahoo.com,  Chicago,IL,2022-03-04,Organic,25
+C0070,Noah Nguyen,noah.nguyen70@gmail.com,chicago,IL,2022-05-28,referral,22
+C0117,ANA WILSON,ana.wilson117@gmail.com,Dallas,TX,09/05/2022,PAID_ADS,-1
+C0297,Ana Kim,ana.kim297@yahoo.com,new york,ny,09/09/2023,organic ,37
+C0174,David Brown,david.brown174@yahoo.com,chicago,IL,2024-03-25,referral,64
+C0153,Ana Khan,ana.khan153@gmail.com,Boston,MA,18-May-2022,social,35
+C0004,Ana Adeyemi,ana.adeyemi4@gmail.com,Los Angeles,CA,2024-05-25,paid_ads,42
+C0061,Tom Smith,tom.smith61@yahoo.com,Seattle,WA,11/20/2023,organic,66
+C0090,Omar Silva,omar.silva90@gmail.com,Austin,TX,06/17/2024,Organic,45
+C0262,Aisha Chen,aisha.chen262@gmail.com,New York,NY,2022-06-27,Organic,
+C0049,Noah Brown,noah.brown49@yahoo.com,Seattle,WA,2023-04-21,Referral,-1
+C0119,Maria Tanaka,maria.tanaka119@gmail.com,chicago,IL,11/04/2023,email,-1
+C0238,Sofia Rodriguez,sofia.rodriguez238@gmail.com,New York,NY,01/27/2023,email,48
+C0249,MARIA SILVA,maria.silva249@gmail.com,Chicago,IL,2024-01-20,paid_ads,39
+C0123,Wei Ferreira,wei.ferreira123@yahoo.com,Austin,TX,2022-10-30,Referral,28
+C0274,Wei Sato,wei.sato274@gmail.com,Houston,TX,02/19/2024,referral,49
+C0208,Priya Tanaka,priya.tanaka208@gmail.com,Austin,TX,24-Mar-2024,paid_ads,43
+C0171,Fatima Sato,fatima.sato171@yahoo.com,  Chicago,IL,2024-03-05,social,52
+C0034,Omar Sato,omar.sato34@yahoo.com,Austin,TX,10/11/2023,paid_ads,70
+C0072,Priya Silva,priya.silva72@gmail.com,Denver,CO,2022-04-13,PAID_ADS,-1
+C0107,Ana Garcia,ana.garcia107@gmail.com,Phoenix,AZ,09/16/2022,referral,39
+C0253,Wei Lee,wei.lee253@gmail.com,Los Angeles ,CA ,2023-04-22,PAID_ADS,54
+C0097,Sofia Sato,sofia.sato97@gmail.com,Los Angeles,CA,10/18/2022,social,51
+C0087,James Adeyemi,james.adeyemi87@gmail.com,chicago,IL,2023-03-08,paid_ads,48
+C0064,Grace Wilson,grace.wilson64@gmail.com,Seattle,WA,2022-02-22,organic ,26
+C0168,Grace Sato,grace.sato168@yahoo.com,New York,NY,2023-07-30,Referral,53
+C0149,Liam Brown,liam.brown149@yahoo.com,Phoenix,AZ,2022-05-21,Organic,33
+C0197,Grace Ferreira,grace.ferreira197@gmail.com,new york,ny,2023-02-10,Organic,46
+C0250,Yuki Smith,yuki.smith250@yahoo.com,  Chicago,IL,30-Jul-2022,Referral,62
+C0279,GRACE COSTA,,chicago,IL,2022-04-29,Referral,25
+C0146,Kenji Nguyen,kenji.nguyen146@yahoo.com,Denver,CO,01/09/2024,PAID_ADS,57
+C0135,Kenji Silva,kenji.silva135@gmail.com,  Chicago,IL,2023-09-14,email,64
+C0052,Omar Adeyemi,omar.adeyemi52@gmail.com,Phoenix,AZ,2022-08-25,Organic,38
+C0108,Ngozi Silva,ngozi.silva108@gmail.com,Phoenix,AZ,2023-07-27,email,70
+C0126,Ngozi Adeyemi,ngozi.adeyemi126@gmail.com,Phoenix,AZ,13-Sep-2022,organic,65
+C0296,Yuki Hassan,yuki.hassan296@yahoo.com,Los Angeles,CA,02/01/2023,email,50
+C0152,Maria Patel,MARIA.PATEL152@YAHOO.COM,Seattle,WA,2023-05-23,PAID_ADS,-1
+C0164,Fatima Garcia,,Houston,TX,2022-03-10,organic,46
+C0036,  Priya Johnson ,priya.johnson36@yahoo.com,new york,ny,2022-08-13,organic ,47
+C0032,David Costa,david.costa32@yahoo.com,new york,ny,2022-12-01,PAID_ADS,53
+C0121,Elena Hassan,ELENA.HASSAN121@GMAIL.COM,Phoenix,AZ,01-Jan-2023,organic,73
+C0145,Carlos Ferreira,carlos.ferreira145@gmail.com,chicago,IL,2022-05-22,organic ,38
+C0270,Carlos Nguyen,carlos.nguyen270@yahoo.com,Austin,TX,2023-01-03,referral,71
+C0226,David Brown,david.brown226@gmail.com,Houston,TX,2024-04-03,organic,43
+C0103,Liam Davis,liam.davis103@yahoo.com,Dallas,TX,27-Nov-2022,email,27
+C0291,  James Khan ,james.khan291@yahoo.com,Dallas,TX,2023-10-15,organic ,53
+C0068,Yuki Johnson,yuki.johnson68@gmail.com,Boston,MA,26-Nov-2022,Organic,54
+C0044,Ngozi Kim,ngozi.kim44@yahoo.com,Houston,TX,2024-05-09,referral,33
+C0219,  Wei Smith ,wei.smith219@gmail.com,new york,ny,2023-06-03,organic ,67
+C0225,Yuki Adeyemi,yuki.adeyemi225@yahoo.com,Boston,MA,01/02/2024,Referral,32
+C0195,Wei Khan,wei.khan195@gmail.com,San Diego,CA,2023-05-10,paid_ads,46
+C0018,Maria Patel,maria.patel18@gmail.com,new york,ny,15-Dec-2023,organic ,60
+C0185,Wei Smith,wei.smith185@yahoo.com,new york,ny,2023-04-05,organic ,44
+C0042,Aisha Wilson,aisha.wilson42@yahoo.com,Austin,TX,2022-01-28,Referral,26
+C0261,Liam Nguyen,liam.nguyen261@yahoo.com,Denver,CO,02/21/2023,organic ,73
+C0234,Kenji Wilson,kenji.wilson234@gmail.com,Los Angeles,CA,2022-01-13,Organic,26
+C0235,Wei Davis,wei.davis235@gmail.com,Austin,TX,03/31/2023,paid_ads,75
+C0223,  Tom Khan ,tom.khan223@yahoo.com,chicago,IL,08/14/2023,social,47
+C0127,Grace Khan,grace.khan127@gmail.com,Boston,MA,2023-05-18,referral,72
+C0106,David Chen,david.chen106@gmail.com,San Diego,CA,2023-09-17,email,36
+C0218,Ana Chen,ana.chen218@yahoo.com,Denver,CO,2024-05-09,email,52
+C0298,David Lee,david.lee298@yahoo.com,Austin,TX,16-May-2022,referral,50
+C0192,Omar Ferreira,omar.ferreira192@gmail.com,Austin,TX,2022-03-29,Organic,60
+C0124,Maria Adeyemi,maria.adeyemi124@yahoo.com,Austin,TX,2023-10-15,organic ,69
+C0047,Ana Khan,ana.khan47@gmail.com,Los Angeles,CA,06/03/2023,organic,72
+C0020,Aisha Chen,aisha.chen20@gmail.com,Houston,TX,2023-08-16,paid_ads,44
+C0260,Maria Sato,maria.sato260@gmail.com,Phoenix,AZ,2024-05-13,paid_ads,73
+C0293,Priya Smith,priya.smith293@yahoo.com,chicago,IL,2022-04-19,referral,49
+C0058,Aisha Smith,AISHA.SMITH58@GMAIL.COM,Phoenix,AZ,21-Dec-2023,paid_ads,61
+C0265,Carlos Kim,,Seattle,WA,02/25/2024,social,26
+C0187,Omar Patel,omar.patel187@gmail.com,Chicago,IL,2023-03-22,PAID_ADS,48
+C0134,Noah Brown,noah.brown134@gmail.com,Austin,TX,2023-07-13,PAID_ADS,48
+C0088,Noah Khan,noah.khan88@yahoo.com,Austin,TX,2023-06-18,organic,21
+C0128,Liam Chen,liam.chen128@yahoo.com,San Diego,CA,2023-07-10,PAID_ADS,72
+C0240,Priya Patel,priya.patel240@gmail.com,New York,NY,22-Feb-2024,Organic,54
+C0157,Ana Kim,ana.kim157@gmail.com,new york,ny,2023-12-20,social,66
+C0154,Aisha Wilson,aisha.wilson154@gmail.com,Austin,TX,2024-02-15,Referral,70
+C0173,John Smith,john.smith173@yahoo.com,  Chicago,IL,2022-08-24,Organic,49
+C0202,Ngozi Smith,ngozi.smith202@gmail.com,new york,ny,2023-12-03,social,49
+C0233,Ana Garcia,ana.garcia233@gmail.com,new york,ny,2023-06-10,PAID_ADS,34
+C0147,Tom Lee,tom.lee147@yahoo.com,chicago,IL,2023-12-23,social,40
+C0026,John Ferreira,john.ferreira26@yahoo.com,Boston,MA,2023-01-02,Organic,60
+C0013,Carlos Silva,carlos.silva13@gmail.com,Houston,TX,2022-08-19,organic,55
+C0141,  Omar Tanaka ,omar.tanaka141@gmail.com,Los Angeles ,CA ,06/02/2022,organic ,26
+C0009,  Tom Lee ,tom.lee9@yahoo.com,Phoenix,AZ,02/27/2024,paid_ads,36
+C0142,Aisha Tanaka,aisha.tanaka142@gmail.com,San Diego,CA,05/17/2023,PAID_ADS,48
+C0271,Elena Khan,elena.khan271@yahoo.com,Austin,TX,12/10/2022,Organic,40
+C0177,  Tom Lee ,tom.lee177@yahoo.com,Boston,MA,2022-07-03,paid_ads,51
+C0212,Tom Chen,tom.chen212@gmail.com,new york,ny,2023-10-03,Organic,45
+C0258,John Davis,john.davis258@yahoo.com,Los Angeles,CA,2024-03-15,organic ,74
+C0060,Elena Wilson,elena.wilson60@yahoo.com,Los Angeles ,CA ,2023-03-25,organic,74
+C0120,Aisha Wilson,aisha.wilson120@gmail.com,Los Angeles ,CA ,2022-02-07,organic,68
+C0222,AISHA KHAN,aisha.khan222@gmail.com,San Diego,CA,03/12/2024,PAID_ADS,28
+C0247,Wei Nguyen,wei.nguyen247@gmail.com,Los Angeles,CA,2024-01-08,Referral,46
+C0086,Carlos Kim,CARLOS.KIM86@YAHOO.COM,Chicago,IL,2022-05-14,referral,
+C0272,Sofia Nguyen,sofia.nguyen272@gmail.com,Austin,TX,2023-08-21,paid_ads,48
+C0015,Noah Davis,noah.davis15@yahoo.com,new york,ny,2022-12-29,social,73
+C0203,PRIYA SILVA,priya.silva203@gmail.com,Seattle,WA,2024-02-24,organic ,25
+C0033,Kenji Patel,KENJI.PATEL33@YAHOO.COM,new york,ny,2024-03-15,email,47
+C0277,Elena Wilson,elena.wilson277@gmail.com,  Chicago,IL,2023-05-17,Organic,28
+C0029,Priya Smith,priya.smith29@gmail.com,  Chicago,IL,2023-10-19,organic ,39
+C0024,David Rodriguez,david.rodriguez24@yahoo.com,New York,NY,04/05/2022,PAID_ADS,-1
+C0278,Kenji Smith,kenji.smith278@gmail.com,Chicago,IL,2022-05-07,organic,42
+C0299,Fatima Adeyemi,fatima.adeyemi299@yahoo.com,Boston,MA,2024-05-11,Referral,-1
+C0224,Noah Patel,noah.patel224@gmail.com,Houston,TX,2024-01-29,organic,72
+C0190,Tom Tanaka,tom.tanaka190@gmail.com,Seattle,WA,2023-07-18,social,63
+C0115,James Nguyen,james.nguyen115@yahoo.com,Phoenix,AZ,2024-04-29,referral,66
+C0188,Priya Sato,priya.sato188@gmail.com,  Chicago,IL,05/11/2024,email,46
+C0169,Tom Rodriguez,tom.rodriguez169@gmail.com,Denver,CO,2022-07-15,Referral,
+C0045,Noah Rodriguez,noah.rodriguez45@gmail.com,chicago,IL,04/28/2022,referral,
+C0255,Yuki Davis,yuki.davis255@gmail.com,San Diego,CA,08-Aug-2023,referral,25
+C0268,David Brown,david.brown268@gmail.com,Phoenix,AZ,2022-07-12,Organic,75
+C0130,ANA CHEN,ana.chen130@yahoo.com,new york,ny,2024-04-23,referral,38
+C0209,Ngozi Wilson,ngozi.wilson209@gmail.com,chicago,IL,04/15/2023,email,72
+C0181,AISHA NGUYEN,aisha.nguyen181@gmail.com,Boston,MA,2022-03-20,Organic,54
+C0237,Tom Brown,tom.brown237@yahoo.com,Los Angeles ,CA ,26-Feb-2023,social,21
+C0071,David Costa,david.costa71@yahoo.com,new york,ny,11/21/2022,social,73
+C0069,Sofia Garcia,sofia.garcia69@yahoo.com,Seattle,WA,04/20/2024,referral,49
+C0051,Grace Kim,grace.kim51@gmail.com,Houston,TX,02/19/2023,PAID_ADS,60
+C0263,Maria Adeyemi,maria.adeyemi263@yahoo.com,Los Angeles,CA,2023-11-29,email,49
+C0074,Noah Johnson,noah.johnson74@gmail.com,Los Angeles ,CA ,10/22/2022,referral,22
+C0001,Fatima Smith,fatima.smith1@gmail.com,San Diego,CA,2022-03-31,organic,19
+C0006,Grace Kim,grace.kim6@yahoo.com,  Chicago,IL,2023-02-15,Organic,54
+C0016,Fatima Garcia,fatima.garcia16@yahoo.com,Los Angeles ,CA ,2022-05-24,PAID_ADS,47
+C0205,Tom Adeyemi,tom.adeyemi205@yahoo.com,Houston,TX,04/10/2024,email,73
+C0243,DAVID GARCIA,david.garcia243@yahoo.com,Denver,CO,09-Jan-2023,email,63
+C0216,John Khan,john.khan216@yahoo.com,Phoenix,AZ,2023-10-23,organic ,56
+C0077,Priya Costa,priya.costa77@gmail.com,Seattle,WA,11/07/2023,referral,58
+C0037,Fatima Wilson,fatima.wilson37@yahoo.com,Seattle,WA,03/30/2023,organic ,45
+C0209,Ngozi Wilson,ngozi.wilson209@gmail.com,chicago,IL,04/15/2023,email,72
+C0139,Sofia Johnson,sofia.johnson139@yahoo.com,Dallas,TX,2023-07-30,organic ,36
+C0266,James Kim,james.kim266@gmail.com,new york,ny,21-Jan-2023,social,34
+C0057,Sofia Silva,sofia.silva57@yahoo.com,Austin,TX,2022-08-05,paid_ads,28
+C0156,Tom Adeyemi,tom.adeyemi156@gmail.com,San Diego,CA,12/22/2023,paid_ads,58
+C0041,Sofia Lee,sofia.lee41@yahoo.com,new york,ny,2023-05-13,email,60
+C0248,Sofia Sato,sofia.sato248@gmail.com,Dallas,TX,10/29/2023,Organic,28
+C0008,John Hassan,john.hassan8@yahoo.com,Austin,TX,2023-03-09,Referral,42
+C0102,Ngozi Adeyemi,ngozi.adeyemi102@yahoo.com,Houston,TX,06/27/2022,paid_ads,29
+C0228,Carlos Lee,carlos.lee228@gmail.com,  Chicago,IL,10/14/2023,organic,-1
+C0269,Ana Tanaka,ana.tanaka269@yahoo.com,Phoenix,AZ,2023-03-05,organic,55
+C0221,Wei Silva,wei.silva221@yahoo.com,new york,ny,2022-04-29,organic,37
+C0182,Grace Nguyen,grace.nguyen182@yahoo.com,chicago,IL,2022-12-21,Referral,32
+C0078,  Maria Silva ,maria.silva78@gmail.com,  Chicago,IL,2024-02-05,Organic,26
+C0075,Noah Silva,noah.silva75@gmail.com,new york,ny,2024-05-23,Organic,42
+C0190,Tom Tanaka,tom.tanaka190@gmail.com,Seattle,WA,2023-07-18,social,63
+C0223,  Tom Khan ,tom.khan223@yahoo.com,chicago,IL,08/14/2023,social,47
+C0092,Fatima Adeyemi,fatima.adeyemi92@yahoo.com,Los Angeles,CA,2023-02-25,Referral,73
+C0256,Aisha Rodriguez,aisha.rodriguez256@gmail.com,Denver,CO,2023-10-05,PAID_ADS,38
+C0210,Carlos Ferreira,carlos.ferreira210@gmail.com,Chicago,IL,03-Aug-2023,email,75
+C0150,PRIYA KIM,priya.kim150@yahoo.com,New York,NY,18-Jul-2023,referral,44
+C0200,Ana Davis,ana.davis200@gmail.com,chicago,IL,2022-05-25,Referral,56
+C0201,Aisha Sato,aisha.sato201@yahoo.com,Los Angeles ,CA ,2022-10-23,email,71
+C0288,Priya Nguyen,priya.nguyen288@yahoo.com,Los Angeles ,CA ,12/21/2022,Referral,27
+C0031,  Tom Garcia ,tom.garcia31@yahoo.com,chicago,IL,01/25/2024,email,45
+C0236,Fatima Garcia,fatima.garcia236@yahoo.com,Los Angeles ,CA ,2022-01-31,Referral,29
+C0005,Ngozi Patel,ngozi.patel5@gmail.com,Dallas,TX,2023-10-13,Organic,28
+C0081,Tom Davis,tom.davis81@gmail.com,Dallas,TX,2023-07-29,Organic,59
+C0111,  Ana Patel ,ana.patel111@gmail.com,Dallas,TX,10/19/2022,social,32
+C0158,Carlos Kim,carlos.kim158@yahoo.com,  Chicago,IL,21-Mar-2022,paid_ads,21
+C0245,Ngozi Kim,ngozi.kim245@gmail.com,Chicago,IL,2024-01-17,Referral,72
+C0116,JAMES CHEN,james.chen116@gmail.com,new york,ny,04/24/2022,Organic,37
+C0300,KENJI JOHNSON,kenji.johnson300@gmail.com,Austin,TX,2022-09-14,organic,62
+C0105,Noah Lee,noah.lee105@gmail.com,Houston,TX,11/26/2022,organic ,27
+C0287,John Sato,john.sato287@gmail.com,  Chicago,IL,01/13/2022,organic ,67
+C0059,Noah Rodriguez,noah.rodriguez59@yahoo.com,Los Angeles,CA,2022-03-03,PAID_ADS,56
+C0262,Aisha Chen,aisha.chen262@gmail.com,New York,NY,2022-06-27,Organic,
+C0231,Tom Nguyen,tom.nguyen231@yahoo.com,Houston,TX,18-Mar-2022,referral,67
+C0288,Priya Nguyen,priya.nguyen288@yahoo.com,Los Angeles ,CA ,12/21/2022,Referral,27
+C0065,YUKI KHAN,yuki.khan65@yahoo.com,New York,NY,2023-07-20,Organic,71
+C0046,Elena Davis,elena.davis46@gmail.com,chicago,IL,04/30/2024,paid_ads,62
+C0014,James Chen,JAMES.CHEN14@GMAIL.COM,San Diego,CA,2022-09-01,social,31
+C0183,Ana Costa,ana.costa183@gmail.com,Los Angeles ,CA ,2022-08-22,Referral,45
+C0023,Omar Smith,omar.smith23@yahoo.com,Phoenix,AZ,29-Apr-2022,organic ,27
+C0010,Tom Hassan,tom.hassan10@gmail.com,San Diego,CA,2023-09-16,email,66
+C0085,Wei Rodriguez,wei.rodriguez85@gmail.com,Chicago,IL,2024-03-16,paid_ads,71
+C0118,Noah Ferreira,noah.ferreira118@yahoo.com,San Diego,CA,06/04/2023,organic ,-1
+C0289,ANA GARCIA,ana.garcia289@yahoo.com,Chicago,IL,03/18/2022,email,33
+C0040,Sofia Tanaka,sofia.tanaka40@yahoo.com,new york,ny,2023-05-04,email,37
+C0191,Wei Ferreira,wei.ferreira191@gmail.com,new york,ny,2024-03-19,social,56
+C0019,Elena Rodriguez,elena.rodriguez19@yahoo.com,Dallas,TX,2023-05-04,organic ,28
+C0276,Carlos Smith,carlos.smith276@gmail.com,Chicago,IL,2022-04-16,PAID_ADS,28
+C0112,Yuki Rodriguez,yuki.rodriguez112@yahoo.com,new york,ny,2023-05-30,referral,70
+C0180,Omar Garcia,omar.garcia180@yahoo.com,Boston,MA,03/18/2022,PAID_ADS,75
+C0200,Ana Davis,ana.davis200@gmail.com,chicago,IL,2022-05-25,Referral,56
+C0053,Aisha Rodriguez,aisha.rodriguez53@yahoo.com,Phoenix,AZ,04/13/2022,PAID_ADS,32
+C0275,John Costa,,San Diego,CA,07/24/2022,organic,75
+C0109,Omar Chen,omar.chen109@gmail.com,Houston,TX,16-Dec-2022,social,30
+C0176,Omar Wilson,omar.wilson176@yahoo.com,Los Angeles ,CA ,2022-01-17,organic ,-1
+C0055,David Patel,david.patel55@yahoo.com,Los Angeles ,CA ,2022-03-17,organic,27
+C0162,Kenji Tanaka,kenji.tanaka162@yahoo.com,Los Angeles,CA,02-Jul-2022,Referral,51
+C0241,Ngozi Patel,ngozi.patel241@yahoo.com,New York,NY,12/22/2023,referral,54
+C0054,Grace Johnson,grace.johnson54@yahoo.com,Denver,CO,2024-02-10,organic,54
+C0017,Liam Lee,LIAM.LEE17@YAHOO.COM,Seattle,WA,2024-05-19,Referral,49
+C0222,AISHA KHAN,aisha.khan222@gmail.com,San Diego,CA,03/12/2024,PAID_ADS,28
+C0002,Ana Smith,ana.smith2@yahoo.com,Phoenix,AZ,08-Apr-2024,referral,62
+C0137,Sofia Kim,sofia.kim137@yahoo.com,Houston,TX,2024-02-21,organic ,47
+C0138,James Chen,james.chen138@yahoo.com,New York,NY,2022-10-16,social,36
+C0217,James Silva,james.silva217@gmail.com,Seattle,WA,23-Mar-2024,social,42
+C0043,Tom Tanaka,tom.tanaka43@gmail.com,Denver,CO,2023-03-08,paid_ads,-1
+C0122,Ngozi Ferreira,ngozi.ferreira122@yahoo.com,Los Angeles ,CA ,2023-12-10,organic ,35
+C0022,Fatima Chen,fatima.chen22@gmail.com,Houston,TX,2023-01-14,social,71
+C0215,OMAR DAVIS,omar.davis215@gmail.com,Chicago,IL,02/26/2023,social,73
+C0229,Elena Khan,elena.khan229@gmail.com,Chicago,IL,2023-12-30,organic,32
+C0050,Aisha Sato,aisha.sato50@gmail.com,Phoenix,AZ,2023-07-24,Organic,23
+C0273,Kenji Hassan,kenji.hassan273@yahoo.com,new york,ny,07-Aug-2023,social,27
+C0254,Fatima Chen,fatima.chen254@gmail.com,New York,NY,2024-05-10,organic ,44
+C0012,Yuki Chen,yuki.chen12@gmail.com,Chicago,IL,2022-09-29,Referral,31
+C0125,James Johnson,james.johnson125@gmail.com,Austin,TX,2023-01-11,organic,56
+C0092,Fatima Adeyemi,fatima.adeyemi92@yahoo.com,Los Angeles,CA,2023-02-25,Referral,73
+C0144,Omar Costa,omar.costa144@yahoo.com,chicago,IL,2022-04-23,social,38
+C0206,Aisha Costa,aisha.costa206@gmail.com,Phoenix,AZ,2023-09-04,email,63
+C0132,Aisha Patel,aisha.patel132@gmail.com,Denver,CO,2022-03-22,organic ,35
+C0295,Noah Khan,noah.khan295@yahoo.com,Los Angeles ,CA ,2022-01-05,organic,53
+C0198,Carlos Rodriguez,carlos.rodriguez198@yahoo.com,San Diego,CA,2022-07-11,Organic,47
+C0246,Maria Patel,maria.patel246@yahoo.com,Boston,MA,2023-05-24,paid_ads,33
+C0133,Grace Chen,grace.chen133@yahoo.com,chicago,IL,2023-09-12,organic,70
+C0173,John Smith,john.smith173@yahoo.com,  Chicago,IL,2022-08-24,Organic,49
+C0073,Maria Silva,maria.silva73@gmail.com,Chicago,IL,2022-06-24,Referral,57
+C0186,Grace Chen,GRACE.CHEN186@YAHOO.COM,Seattle,WA,03/28/2022,organic ,75
+C0139,Sofia Johnson,sofia.johnson139@yahoo.com,Dallas,TX,2023-07-30,organic ,36
+C0066,Fatima Johnson,fatima.johnson66@yahoo.com,Los Angeles ,CA ,2022-09-07,referral,42
+C0099,Grace Kim,grace.kim99@yahoo.com,New York,NY,2023-03-23,paid_ads,73
+C0242,Yuki Lee,yuki.lee242@gmail.com,San Diego,CA,2023-05-05,Organic,69
+C0204,Grace Adeyemi,grace.adeyemi204@yahoo.com,new york,ny,04/15/2022,Organic,
+C0098,KENJI COSTA,kenji.costa98@yahoo.com,Phoenix,AZ,2022-12-02,social,65
+C0284,David Ferreira,david.ferreira284@yahoo.com,Austin,TX,2023-10-25,email,75
+C0027,Sofia Costa,sofia.costa27@gmail.com,Chicago,IL,2023-02-27,email,68
+C0175,Grace Garcia,grace.garcia175@gmail.com,New York,NY,2023-02-27,Organic,
+C0011,Omar Smith,omar.smith11@gmail.com,Seattle,WA,2022-11-11,Organic,74
+C0063,Yuki Silva,YUKI.SILVA63@YAHOO.COM,Phoenix,AZ,2022-11-28,Referral,73
+C0160,Omar Ferreira,omar.ferreira160@gmail.com,new york,ny,09/18/2022,Organic,55
+C0158,Carlos Kim,carlos.kim158@yahoo.com,  Chicago,IL,21-Mar-2022,paid_ads,21
+C0165,Maria Kim,maria.kim165@gmail.com,New York,NY,2022-05-24,PAID_ADS,32
+C0232,Fatima Patel,fatima.patel232@gmail.com,Los Angeles ,CA ,2022-11-12,paid_ads,23
+C0292,David Adeyemi,david.adeyemi292@yahoo.com,Dallas,TX,04/30/2023,email,63
+C0115,James Nguyen,james.nguyen115@yahoo.com,Phoenix,AZ,2024-04-29,referral,66
+C0294,Sofia Khan,sofia.khan294@gmail.com,Denver,CO,2024-03-11,email,24
+C0172,Ngozi Hassan,ngozi.hassan172@yahoo.com,  Chicago,IL,2022-07-28,Referral,20
+C0030,Tom Patel,tom.patel30@gmail.com,Seattle,WA,2022-11-18,organic ,25
+C0282,Grace Sato,,Los Angeles,CA,04/24/2022,social,27
+C0167,  Aisha Ferreira ,aisha.ferreira167@gmail.com,San Diego,CA,11/23/2022,Referral,27
+C0251,Grace Brown,grace.brown251@gmail.com,Los Angeles ,CA ,2022-06-07,organic,45
+C0211,FATIMA WILSON,fatima.wilson211@gmail.com,new york,ny,27-Jul-2022,referral,74
+C0144,Omar Costa,omar.costa144@yahoo.com,chicago,IL,2022-04-23,social,38
+C0122,Ngozi Ferreira,ngozi.ferreira122@yahoo.com,Los Angeles ,CA ,2023-12-10,organic ,35
+C0286,John Garcia,john.garcia286@gmail.com,Dallas,TX,2023-11-26,Referral,
+C0159,Carlos Davis,carlos.davis159@yahoo.com,chicago,IL,2023-08-21,organic ,46
+C0193,Ana Garcia,ana.garcia193@yahoo.com,Seattle,WA,2023-03-17,paid_ads,34
+C0244,Fatima Nguyen,fatima.nguyen244@gmail.com,Los Angeles ,CA ,2023-10-27,organic ,62
+C0056,Elena Chen,elena.chen56@yahoo.com,Houston,TX,2024-03-05,social,46
+C0076,Elena Smith,elena.smith76@gmail.com,chicago,IL,20-Feb-2022,social,71
+C0093,Elena Costa,elena.costa93@yahoo.com,Denver,CO,2022-04-21,organic ,41
+C0257,Wei Chen,wei.chen257@gmail.com,Denver,CO,01/13/2022,organic ,68
+C0281,Ana Khan,ana.khan281@gmail.com,Denver,CO,20-Jun-2023,email,63
+C0110,Wei Silva,wei.silva110@yahoo.com,New York,NY,2023-11-09,referral,56
+C0114,Sofia Chen,,New York,NY,2023-02-10,Organic,42
+C0179,Maria Chen,maria.chen179@gmail.com,Los Angeles,CA,05/27/2023,email,54
+C0048,Sofia Adeyemi,sofia.adeyemi48@yahoo.com,Austin,TX,10/04/2022,organic ,67
+C0207,Omar Khan,omar.khan207@gmail.com,Austin,TX,05/10/2022,referral,33
+C0213,James Rodriguez,,chicago,IL,12/18/2022,Referral,62
+C0082,  Elena Ferreira ,elena.ferreira82@gmail.com,Houston,TX,2023-07-05,social,41
+C0259,Kenji Sato,kenji.sato259@gmail.com,Austin,TX,2023-12-12,Referral,74
+C0035,Elena Kim,elena.kim35@gmail.com,Seattle,WA,2022-03-16,Organic,63
+C0267,Omar Costa,omar.costa267@yahoo.com,  Chicago,IL,07/29/2023,PAID_ADS,37
+C0095,Elena Nguyen,elena.nguyen95@gmail.com,chicago,IL,11-Oct-2023,paid_ads,65
+C0113,Tom Garcia,tom.garcia113@yahoo.com,Denver,CO,2022-05-08,referral,35
+C0163,James Smith,james.smith163@yahoo.com,Houston,TX,2022-09-11,referral,35
+C0038,Aisha Sato,aisha.sato38@yahoo.com,Los Angeles ,CA ,2023-10-04,social,22
+C0184,Kenji Chen,kenji.chen184@gmail.com,new york,ny,12/30/2023,referral,65
+C0252,  Ana Sato ,ana.sato252@gmail.com,Denver,CO,2022-04-29,Referral,48
+C0155,Kenji Khan,kenji.khan155@gmail.com,Houston,TX,04/03/2023,email,37
+C0027,Sofia Costa,sofia.costa27@gmail.com,Chicago,IL,2023-02-27,email,68
+C0166,David Davis,david.davis166@gmail.com,Austin,TX,2023-06-18,PAID_ADS,35
+C0079,Ngozi Hassan,ngozi.hassan79@gmail.com,Seattle,WA,10/30/2022,email,69
+C0290,Omar Kim,omar.kim290@yahoo.com,Dallas,TX,2023-04-04,social,46
+C0080,John Kim,john.kim80@yahoo.com,  Chicago,IL,04/03/2022,organic,34
+C0239,Noah Hassan,,Seattle,WA,2024-03-08,social,51
+C0170,Wei Rodriguez,wei.rodriguez170@yahoo.com,Boston,MA,2022-12-07,organic,31
+C0003,Carlos Nguyen,carlos.nguyen3@gmail.com,New York,NY,2024-01-18,paid_ads,42
+C0131,Omar Adeyemi,omar.adeyemi131@yahoo.com,Chicago,IL,2023-03-20,organic,71
+C0083,Grace Ferreira,grace.ferreira83@yahoo.com,Dallas,TX,22-Feb-2023,PAID_ADS,20
+C0067,John Chen,john.chen67@gmail.com,Denver,CO,2022-01-03,PAID_ADS,71
+C0136,Kenji Johnson,kenji.johnson136@gmail.com,Los Angeles ,CA ,2022-09-11,organic,36
+C0285,Wei Adeyemi,wei.adeyemi285@gmail.com,new york,ny,08-Dec-2023,Referral,59
+C0143,Fatima Ferreira,,Los Angeles ,CA ,29-Sep-2022,Organic,64
+C0220,Wei Lee,wei.lee220@gmail.com,Seattle,WA,2022-06-09,Referral,55
+C0021,David Brown,david.brown21@gmail.com,Phoenix,AZ,2023-04-14,paid_ads,18
+C0194,Grace Davis,grace.davis194@gmail.com,chicago,IL,2023-05-28,organic,48
+C0062,Liam Brown,liam.brown62@yahoo.com,  Chicago,IL,2023-02-23,paid_ads,72
+C0264,Yuki Davis,yuki.davis264@yahoo.com,Los Angeles,CA,2022-10-19,organic,28
+C0089,Sofia Khan,sofia.khan89@gmail.com,Los Angeles,CA,2022-05-10,organic ,63
+C0096,Liam Nguyen,liam.nguyen96@gmail.com,Boston,MA,2022-02-23,organic,61
+C0039,David Nguyen,david.nguyen39@gmail.com,Houston,TX,2022-03-07,email,52
+C0091,David Wilson,david.wilson91@gmail.com,Chicago,IL,05-Dec-2023,paid_ads,23
+C0230,Ngozi Wilson,ngozi.wilson230@gmail.com,Los Angeles,CA,2023-08-30,Referral,60
+C0151,Yuki Sato,yuki.sato151@gmail.com,Seattle,WA,04/02/2022,Organic,52
+C0100,Kenji Ferreira,kenji.ferreira100@yahoo.com,Los Angeles ,CA ,05/01/2024,email,23
+C0101,Sofia Davis,sofia.davis101@yahoo.com,Seattle,WA,2022-06-22,paid_ads,51
+C0280,John Rodriguez,john.rodriguez280@gmail.com,Phoenix,AZ,09/30/2023,referral,44
+C0009,  Tom Lee ,tom.lee9@yahoo.com,Phoenix,AZ,02/27/2024,paid_ads,36
+C0189,Ana Johnson,ana.johnson189@yahoo.com,new york,ny,2022-11-23,social,54
+C0116,JAMES CHEN,james.chen116@gmail.com,new york,ny,04/24/2022,Organic,37
+C0227,Elena Silva,elena.silva227@gmail.com,Phoenix,AZ,01/28/2024,social,41
+C0104,Elena Brown,elena.brown104@gmail.com,  Chicago,IL,2024-05-01,paid_ads,57
+C0129,Aisha Adeyemi,aisha.adeyemi129@gmail.com,New York,NY,2023-01-05,email,47
+C0007,Yuki Tanaka,yuki.tanaka7@gmail.com,San Diego,CA,09/27/2022,Referral,75
+C0028,Priya Brown,PRIYA.BROWN28@GMAIL.COM,Houston,TX,16-Apr-2024,email,37
+C0283,Wei Khan,wei.khan283@gmail.com,New York,NY,04/13/2022,organic,72
+C0161,Wei Lee,wei.lee161@gmail.com,new york,ny,07/04/2022,Referral,41
+C0214,Kenji Chen,kenji.chen214@gmail.com,Seattle,WA,04/12/2024,referral,59
+C0199,Yuki Hassan,yuki.hassan199@gmail.com,  Chicago,IL,2024-05-15,referral,70
+C0196,WEI SILVA,wei.silva196@gmail.com,Seattle,WA,18-Jun-2022,Organic,51
+C0025,Tom Patel,TOM.PATEL25@GMAIL.COM,Boston,MA,09-Dec-2023,organic ,20
+C0148,Tom Silva,tom.silva148@gmail.com,Seattle,WA,2024-04-03,organic,36
